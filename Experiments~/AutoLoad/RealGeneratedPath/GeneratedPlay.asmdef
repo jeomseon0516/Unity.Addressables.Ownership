@@ -1,0 +1,1 @@
+{"name":"RealGate.PlayMode","references":["Jeomseon.Unity.Addressables","Jeomseon.Unity.Addressables.Ownership","Jeomseon.Unity.Ownership","Unity.Addressables"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}
