@@ -4,7 +4,8 @@
   "references": [
     "Jeomseon.Unity.Addressables.Ownership",
     "Jeomseon.Unity.Addressables",
-    "Jeomseon.Unity.Ownership"
+    "Jeomseon.Unity.Ownership",
+    "Unity.Addressables"
   ],
   "optionalUnityReferences": ["TestAssemblies"],
   "autoReferenced": false,

@@ -1,0 +1,1 @@
+{"name":"AutoLoad.Compatibility","references":["RealGate.PlayMode","Jeomseon.Unity.Addressables","Jeomseon.Unity.Addressables.Ownership","Jeomseon.Unity.Ownership","Unity.Addressables"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

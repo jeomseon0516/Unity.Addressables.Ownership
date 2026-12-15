@@ -1,7 +1,7 @@
 {
   "name": "Jeomseon.Unity.Addressables.Ownership",
   "rootNamespace": "Jeomseon.Unity.Addressables.Ownership",
-  "references": ["Jeomseon.Unity.Addressables", "Jeomseon.Unity.Ownership"],
+  "references": ["Jeomseon.Unity.Addressables", "Jeomseon.Unity.Ownership", "Unity.Addressables"],
   "autoReferenced": true,
   "noEngineReferences": false
 }

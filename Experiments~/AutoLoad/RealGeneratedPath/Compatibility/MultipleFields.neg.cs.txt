@@ -1,0 +1,10 @@
+// Copy to the disposable fixture as .cs to check the expected compiler failure.
+using UnityEngine;
+using UnityEngine.AddressableAssets;
+using Jeomseon.Unity.Addressables.Ownership;
+[RequireComponent(typeof(ManagedAssetAutoLoadHost))]
+public sealed partial class MultipleFields : MonoBehaviour
+{
+    [SerializeField, ManagedAsset(AutoLoad = true)] private AssetReferenceSprite _first;
+    [SerializeField, ManagedAsset(AutoLoad = true)] private AssetReferenceSprite _second;
+}
